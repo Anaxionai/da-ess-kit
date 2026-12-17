@@ -2,7 +2,7 @@
 
 <!--
 Copy this file to casestudy/PLAN.md (case study 1, task 4) and fill in every section.
-Keep the six "##" headings exactly as they are: your mentor and AxReview find each part by its heading.
+Keep the six main "##" headings exactly as they are (only "Own dataset check" may go): your mentor and AxReview find each part by its heading.
 Replace every <...> and every line that starts with ">" with your own words.
 One page is enough. Short sentences, real numbers, no filler.
 -->
@@ -10,7 +10,7 @@ One page is enough. Short sentences, real numbers, no filler.
 - **Student:** <your GitHub username>
 - **Case study:** <Returns | Staff turnover | Energy use | own dataset: name>
 - **Date:** <YYYY-MM-DD>
-- **Mentor approval:** <approved on YYYY-MM-DD | changes asked: see PROGRESS.md>
+- **Mentor approval:** <approved by NAME on YYYY-MM-DD | changes asked: see PROGRESS.md>
 
 ## Request
 
@@ -54,6 +54,16 @@ One page is enough. Short sentences, real numbers, no filler.
 ```text
 <the attribution the licence asks for>
 ```
+
+## Own dataset check
+
+> Only for your own dataset. With a kit brief, delete this heading and its list. Write one sentence for each of the five tests in the kit's `capstone/README.md`.
+
+1. The licence allows use in a paid course: 
+2. No person can be identified: 
+3. At most about 1 GB: 
+4. It can answer a manager's decision: 
+5. I can reach it today: 
 
 ## Method
 
