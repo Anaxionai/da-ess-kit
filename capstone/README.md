@@ -54,7 +54,7 @@ You may bring your own public dataset instead, if it passes **all** of these tes
 4. **It can answer a decision.** It has the measure, a time range and at least one way to compare groups. A real manager could ask the question.
 5. **You can reach it today**: a direct download or a documented API, with no sign-in that other people cannot get.
 
-In `PLAN.md`, fill in `## Own dataset check`: the numbers 1 to 5, each with one sentence that shows how your dataset passes the test. Your mentor approves it in writing before task 05.
+In `PLAN.md`, fill in `## Own dataset check`: the numbers 1 to 5, each with one sentence that shows how your dataset passes the test. Your mentor approves it in writing before task 05. The approval needs your mentor's real name and the date: a placeholder such as "Mentor Test", or a date in the future, does not count.
 
 **If your dataset fails a test, or you have no approval by the end of day 1, take a kit brief.** Two weeks are too short to fight the data's terms.
 
